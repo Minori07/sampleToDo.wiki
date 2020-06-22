@@ -3,7 +3,7 @@ Welcome to the sampleToDo wiki!
 
 co:Deで行うToDoアプリチュートリアルの資料です。
 
-この資料およびサンプルコードはちーずさんのToDoアプリを作ろうの会(https://github.com/paplica/todoAppTutorial/wiki)を参考にして作られました。
+この資料およびサンプルコードはちーずさんのToDoアプリを作ろうの会(https://github.com/paplica/todoAppTutorial/wiki）を参考にして作られました。
 
 上記にもある基本的なToDoアプリから少しアレンジを加えたものが出来上がる予定です。
 
